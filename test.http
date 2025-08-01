@@ -1,6 +1,16 @@
 
 @baseUrl = http://localhost:3005
 
+### Afegir una nova nota
+POST {{baseUrl}}/notes
+Content-Type: application/json
+
+{
+  "title": "Fer cafè",
+  "description": "com es fa un bon cafè"
+}
+
+
 
 ### Afegir una nova tasca
 POST {{baseUrl}}/tasks
