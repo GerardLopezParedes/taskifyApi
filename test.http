@@ -1,0 +1,29 @@
+
+@baseUrl = http://localhost:3005
+
+
+### Afegir una nova tasca
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "title": "Fer cafè",
+  "description": "Preparar un bon cafè abans de codificar",
+  "status": "pending"
+}
+
+### Llistar totes les tasques
+GET {{baseUrl}}/tasks
+
+### Modificar una tasca (substitueix :id per un id real)
+PUT {{baseUrl}}/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Fer te",
+  "description": "Potser millor un te verd avui",
+  "status": "in_progress"
+}
+
+### Eliminar una tasca (substitueix :id per un id real)
+DELETE {{baseUrl}}/tasks/1
